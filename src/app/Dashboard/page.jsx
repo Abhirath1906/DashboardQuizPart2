@@ -126,7 +126,7 @@ export default function Home() {
                                 </div>
                                 <div style={{marginTop:"10px"}}>
                                     Click this link to go to my web:
-                                    <Button type="link" href="">Link</Button>
+                                    <Button type="link" href="https://github.com/Abhirath1906/DashboardQuizPart2.git">Link</Button>
                                 </div>
 
                             </div>
